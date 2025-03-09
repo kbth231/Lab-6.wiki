@@ -1,0 +1,93 @@
+# Laboratory Report for Lab 6 of BAE305 Spring 2024 
+
+# Lab 6 – Moving with Purpose: Sensing and Mobility
+
+*By: Kynady Thomas, Natalie Cupples, and Chloe Osborne*
+
+**Submitted 3/12/2025** 
+
+# Introduction/Summary 
+
+The goal of Lab 6- Moving with a Purpose is to learn how to understand and slightly change code given to you to reach a result. There are two parts to this Lab, one part focusing on using the Ultrasonic Sensor, then part 2 is advancing using your motors with the Ultrasonic Sensor. Part 1 was creating the circuit with the Ultrasonic Sensor, and using the code the Arduino IDE website provided. Then, we measured how accurate the readings are from the sensor to our real life readings with a ruler. Part 2 was creating a different circuit with the motors and code provided on Arduino IDE website, with this code given we had to adjust it to run our motors differently. The second part of Part 2 was connecting the motors and the Ultrasonic Sensor, making the motor turn off when it reached a specific distance. We learned the basics of coding and being able to start with declarations, then the setup, then the loop you want. Understanding this order and establishing our declarations as a string or integer was a big part of this lab. The outcome(s) are presented in the code we provide in this report in the Results section, showing how we learned to change inputs and outputs to control our motors by entering speed, as well as using the ultrasonic sensor to control the motor functions of starting and stopping.  
+
+# Materials/Testing Equipment 
+
+* A Computer running Arduino IDE 
+
+* SparkFun Inventor’s kit 
+
+   • RedBoard 
+
+   • Ultrasonic sensor 
+
+   • Two motors 
+
+   • Motor Driver 
+
+![image](https://github.com/user-attachments/assets/b30a420f-abac-472e-b3e3-1d0926fb9ebc)
+
+> Picture 1; Arduino IDE software on computer
+
+![image](https://github.com/user-attachments/assets/63e056bf-2ae1-460f-bbff-4db061ddb43e)
+
+> Picture 2; SparkFun Inventor’s kit 
+
+
+# Test Procedures
+
+## Part 1- Ultrasonic Sensor with distance measuring
+
+![image](https://github.com/user-attachments/assets/d808ecb6-031a-46a7-acd9-7ab9f470b70f)
+
+> Picture 3; Circuit built for using Ultrasonic Sensor
+
+## Part 2- Controlling Motor Speed
+
+
+![image](https://github.com/user-attachments/assets/83c4f57d-120d-4ef5-b02a-fdf2929041f1)
+
+> Picture 4; Circuit built for changing motor speed
+
+
+## Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
+
+![image](https://github.com/user-attachments/assets/484afd45-512a-4d0f-b561-1e201217e56c)
+
+> Picture 5; Circuit built for Ultrasonic Sensor and Motors working together
+
+
+
+ 
+# Results 
+
+### Part 1- Ultrasonic Sensor with distance measuring
+
+### Part 2- Controlling Motor Speed
+
+### Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
+
+
+### Overall  Results
+
+
+# Discussion 
+
+### Part 1 Discussion Questions:
+
+What is the resolution of this sensing system? 
+
+Answer hereee
+
+Try to move your obstacle by a millimeter and determine qualitatively how precise it is. 
+
+Answer hereee
+
+### Part 2 Discussion Questions:
+
+What is the minimum speed number for the motors to move forward?
+
+Answer hereee
+
+# Conclusion 
+
+Slay queens
