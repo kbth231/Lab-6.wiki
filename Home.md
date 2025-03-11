@@ -76,18 +76,18 @@ The goal of Lab 6- Moving with a Purpose is to learn how to understand and sligh
 
 What is the resolution of this sensing system? 
 
-Answer hereee
+We found that the resolution of the sensing system is 1/100 of a cm. This means that the sensor can read values up to two decimal places (e.g. 5.68 cm).
 
 Try to move your obstacle by a millimeter and determine qualitatively how precise it is. 
 
-Answer hereee
+After playing around with different materials and various distances, we determined that the ultrasonic sensor is very precise. When we placed an object at 30 cm, it read 29.17 cm, giving an error value of only 2.8%. We got similar results when placing the object at 29 cm (0.7% error) and 4 cm (0.5% error). 
 
 ### Part 2 Discussion Questions:
 
 What is the minimum speed number for the motors to move forward?
 
-Answer hereee
+The minimum speed for the motors to move forward is around 30 on the PWM scale. 
 
 # Conclusion 
 
-Slay queens
+In summary, all parts of the lab were completed and recorded. In Part 1, we learned how to connect an ultrasonic sensor to a RedBoard and write a code to operate it. We ultimately determined that the resolution of the sensor is 1/100 cm and that the system is very precise. For Part 2 of the lab, we connected two different motors to the RedBoard (while keeping the ultrasonic sensor on), and wrote a code that can change the speed of both elements. We determined that that the minimum speed the motors could rotate is about 30 and the maximum is 255. Overall, we learned how to control various components from the SparkFun Inventors' Kit and how to write code to operate them.
