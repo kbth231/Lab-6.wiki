@@ -26,28 +26,55 @@ The goal of Lab 6- Moving with a Purpose is to learn how to understand and sligh
 
 ![image](https://github.com/user-attachments/assets/b30a420f-abac-472e-b3e3-1d0926fb9ebc)
 
-> Picture 1; Arduino IDE software on computer
+> Figure 1; Arduino IDE software on computer
 
 ![image](https://github.com/user-attachments/assets/63e056bf-2ae1-460f-bbff-4db061ddb43e)
 
-> Picture 2; SparkFun Inventor’s kit 
+> Figure 2; SparkFun Inventor’s kit 
 
-
-# Test Procedures
+# Assembly/Test Procedures
 
 ## Part 1- Ultrasonic Sensor with distance measuring
-
+1. Build the circuit shown in Figure 3.
 ![image](https://github.com/user-attachments/assets/d808ecb6-031a-46a7-acd9-7ab9f470b70f)
 
-> Picture 3; Circuit built for using Ultrasonic Sensor
+> Figure 3; Circuit built for using Ultrasonic Sensor
+2. Connect the RedBoard to the computer and open the Arduino IDE software. 
+3. The following algorithm was used to read the distance from the sensor and send the value over serial communications:
 
+`const int trigPin = 6;`
+`const int echoPin = 7;`
+
+`float duration, distance;`
+
+`void setup() {`
+  `pinMode(trigPin, OUTPUT);`
+  `pinMode(echoPin, INPUT);`
+  `Serial.begin(9600);`
+`}`
+
+`void loop() {`
+  `digitalWrite(trigPin, LOW);`
+  `delayMicroseconds(2);`
+  `digitalWrite(trigPin, HIGH);`
+  `delayMicroseconds(10);`
+  `digitalWrite(trigPin, LOW);`
+
+  `duration = pulseIn(echoPin, HIGH);`
+  `distance = (duration*.0343)/2;`
+  `Serial.print("Distance: ");`
+  `Serial.println(distance);`
+  `delay(100);`
+`}`
+
+4. Use a ruler to test the algorithm.
 ## Part 2- Controlling Motor Speed
-
+1. Build the circuit shown in Figure 4. The ultrasonic sensor connections should be moved to pins 6 and 7 on the RedBoard. 
 
 ![image](https://github.com/user-attachments/assets/83c4f57d-120d-4ef5-b02a-fdf2929041f1)
 
-> Picture 4; Circuit built for changing motor speed
-
+> Figure 4; Circuit built for changing motor speed
+2. Write a program to control the movement of both motors. The code found at https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot was modified by adding: 
 
 ## Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
 
