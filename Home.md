@@ -246,22 +246,58 @@ The goal of Lab 6- Moving with a Purpose is to learn how to understand and sligh
   `analogWrite(PWMB, abs(motorSpeed));                 //now that the motor direction is set, drive it at the entered speed`
 `}`
 
+3. Insert commands via serial port to move both motors at three different speeds (slow, medium, and fast).
+4. Upload the program to the Arduino IDE to test the program. The motors should move as if the robot were turning right, turning left, and going backward at any speed. 
 ## Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
 
 ![image](https://github.com/user-attachments/assets/484afd45-512a-4d0f-b561-1e201217e56c)
 
-> Picture 5; Circuit built for Ultrasonic Sensor and Motors working together
+> Figure 5; Circuit built for Ultrasonic Sensor and Motors working together
 
+5. The code was modified to make the motors stop when the measured distance was less than 10 cm. The following code was added to the program from Part 2 step 2:
+`const int trigPin = 6;`
+`const int echoPin = 7;`
 
+`float duration, distance;`
+was added prior to the setup section
 
- 
+ ` pinMode(trigPin, OUTPUT);`
+  `pinMode(echoPin, INPUT);`
+  `Serial.begin(9600);`
+
+ was added immediately after void setup
+
+`digitalWrite(trigPin, LOW);`
+  `delayMicroseconds(2);`
+  `digitalWrite(trigPin, HIGH);`
+  `delayMicroseconds(10);`
+  `digitalWrite(trigPin, LOW);`
+  `delayMicroseconds(20);`
+  
+  `duration = pulseIn(echoPin, HIGH);`
+  `delay(10);`
+  `distance = (duration*.0343)/2;`
+  `Serial.print("Distance: ");`
+  `Serial.println(distance);`
+
+  `//analogWrite(motorPin, speed);`
+ `if (distance > 10)`
+  `{                                                     //if the switch is in the ON position`
+    `if (Serial.available() > 0)                         //if the user has sent a command to the RedBoard`
+    `{`
+      `botDirection = Serial.readStringUntil(' ');       //read the characters in the command until you reach the first space`
+      `Strspeed = Serial.readStringUntil(' ');            // changed to speed ADDED`
+                              `//read the characters in the command until you reach the second space`
+
+was added to the loop
+
 # Results 
 
 ### Part 1- Ultrasonic Sensor with distance measuring
 
 ### Part 2- Controlling Motor Speed
 
-### Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
+## Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
 
 
 ### Overall  Results
