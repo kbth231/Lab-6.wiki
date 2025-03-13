@@ -300,6 +300,8 @@ was added to the loop
 ### Part 2- Controlling Motor Speed
 * The right and left motors moved in opposite directions, which was first noticed when testing f 60.
 
+These results show that the Ultrasonic Sensor was not exactly right on its measurements, but got more accurate as we got closer to the Sensor. This is common when working with devices, because nothing is ever perfectly going to measure something, and different measuring devices. Also, the code that we had to change was a learning curve, but aided in our learning of how to declare and reference an integer versus a string. The motors were able to meet all of the requirements of the lab, but the motors spun opposite ways.
+
 # Discussion 
 
 ### Part 1 Discussion Questions:
@@ -320,4 +322,4 @@ The minimum speed for the motors to move forward is around 30 on the PWM scale.
 
 # Conclusion 
 
-In summary, all parts of the lab were completed and recorded. In Part 1, we learned how to connect an ultrasonic sensor to a RedBoard and write a code to operate it. We ultimately determined that the resolution of the sensor is 1/100 cm and that the system is very precise. For Part 2 of the lab, we connected two different motors to the RedBoard (while keeping the ultrasonic sensor on), and wrote a code that can change the speed of both elements. We determined that that the minimum speed the motors could rotate is about 30 and the maximum is 255. Overall, we learned how to control various components from the SparkFun Inventors' Kit and how to write code to operate them.
+In summary, all parts of the lab were completed and recorded. In Part 1, we learned how to connect an ultrasonic sensor to a RedBoard and write a code to operate it. We ultimately determined that the resolution of the sensor is 1/100 cm and that the system is very precise. For Part 2 of the lab, we connected two different motors to the RedBoard (while keeping the ultrasonic sensor on), and wrote a code that can change the speed of both elements. We determined that that the minimum speed the motors could rotate is about 30 and the maximum is 255. In addition to the electrical components, ultrasonic sensor, and motor controlling we learned and troubleshooted the code to be able to rearrange and change many inputs components in the loop. Overall, we learned how to control various components from the SparkFun Inventors' Kit and how to edit and manipulate code to operate them. 
