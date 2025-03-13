@@ -292,16 +292,13 @@ was added prior to the setup section
 was added to the loop
 
 # Results 
-
 ### Part 1- Ultrasonic Sensor with distance measuring
+* The sensor read 29.17 cm at 30 cm away.
+* The sensor read 28.78 cm at 29 cm away.
+* The sensor read 3.98 cm at 4 cm away.
 
 ### Part 2- Controlling Motor Speed
-
-## Part 2.2- Using Ultrasonic Sensor distance measuring to manipulate Motor Speed
-
-
-### Overall  Results
-
+* The right and left motors moved in opposite directions, which was first noticed when testing f 60.
 
 # Discussion 
 
